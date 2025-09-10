@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "367134552308",
+    "project_id": "sensorlog-5f604",
+    "storage_bucket": "sensorlog-5f604.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:367134552308:android:3e77d7b4e7fe456f392ea1",
+        "android_client_info": {
+          "package_name": "com.example.sensorlog"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAd18Wz2VduFftKH9YXeYAotV8LFAIQBgY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

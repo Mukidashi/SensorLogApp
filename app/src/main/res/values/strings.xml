@@ -1,0 +1,36 @@
+<resources>
+    <string name="username">ユーザ名</string>
+    <string name="password">パスワード</string>
+    <string name="login_title">RoadManagerにログイン</string>
+    <string name="login_button">ログイン</string>
+    <string name="select_device_explanation">使用するスマートフォンIDを選択してください</string>
+    <string name="select_device">デバイスを決定</string>
+    <string name="setting">設定</string>
+    <string name="setting_account_title">アプリ内設定</string>
+    <string name="setting_privacy_policy_title">プライバシーポリシー</string>
+    <string name="save">保存</string>
+    <string name="manual_upload_button">手動アップロード</string>
+    <string name="upload_message_text" />
+    <string name="upload_message">サーバアップロードが完了していないデータがあります。手動アップロードを実行しますか?</string>
+    <string name="uploading_message">データアップロード中です。</string>
+    <string name="nothing_log_message">サーバアップロードが完了していないデータはありません。</string>
+    <string name="manual_upload">送信中です、しばらくお待ちください。</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="record">撮影</string>
+    <string name="video_check">動画チェック</string>
+    <string name="data_save_tip">データ保存中です、しばらくお待ちください</string>
+    <string name="data_check_tip">データチェック中です、しばらくお待ちください</string>
+    <string name="sd_free">SD 残量: %1$.1fGB</string>
+    <string name="sd_total">総量: %1$.1fGB</string>
+    <string name="record_available_time">残り撮影時間：約%1$d分</string>
+    <string name="alarm_less_75_GB">残り撮影可能時間は約%1$d分です</string>
+    <string name="alarm_less_1_GB">保存容量が無くなったので撮影開始できません。\n追加撮影が必要な場合はRoadManagerサポートチームまで\nお知らせください。</string>
+    <string name="calculating_str">計算中…</string>
+    <string name="dialog_delete_title_text">%sのファイルを削除します。\nこの操作は取り消せません。</string>
+    <string name="dialog_delete_button_cancel">キャンセル</string>
+    <string name="dialog_delete_tip">削除を実行するにはログインパスワードを入力してください。</string>
+    <string name="dialog_delete_error_pwd_tip">パスワードが間違っています。正しいパスワードを入力してください。</string>
+    <string name="dialog_delete_done">%sのファイルを削除が完了しました。</string>
+    <string name="check_result_hint">Result of Data Check</string>
+</resources>

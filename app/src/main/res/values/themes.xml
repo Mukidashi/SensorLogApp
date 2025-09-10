@@ -1,0 +1,81 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.Bridge">
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="colorPrimaryVariant">@color/primaryDarkColor</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/secondaryColor</item>
+        <item name="colorSecondaryVariant">@color/secondaryDarkColor</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+
+        <!-- ActionBarを非表示 -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+
+        <!-- アラートダイアログの共通テーマ-->
+        <item name="android:alertDialogTheme">@style/BaseAlertDialogTheme</item>
+        <item name="alertDialogTheme">@style/BaseAlertDialogTheme</item>
+
+
+    </style>
+
+    <!-- アクションバー付きActivity用   -->
+    <style name="ActionBarAppTheme" parent="AppTheme">
+        <!-- ActionBarを表示 -->
+        <item name="windowActionBar">true</item>
+        <item name="windowNoTitle">false</item>
+    </style>
+
+    <!-- アラートダイアログの共通テーマ -->
+    <style name="buttonBarButtonStyle" parent="Widget.AppCompat.Button.ButtonBar.AlertDialog" />
+
+
+    <style name="buttonBarButtonStyle.Negative">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="buttonBarButtonStyle.Positive">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="DialogButtonStyle" parent="@style/Widget.AppCompat.Button.ButtonBar.AlertDialog">
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="BaseAlertDialogTheme" parent="Theme.MaterialComponents.Dialog.Alert.Bridge">
+        <item name="dialogCornerRadius">16dp</item>
+        <item name="colorPrimary">@color/secondaryColor</item>
+        <item name="colorAccent">@color/secondaryColor</item>
+        <item name="buttonBarButtonStyle">@style/DialogButtonStyle</item>
+        <item name="buttonBarNegativeButtonStyle">@style/buttonBarButtonStyle.Negative</item>
+        <item name="buttonBarPositiveButtonStyle">@style/buttonBarButtonStyle.Positive</item>
+    </style>
+
+    <!--  クリック受付とリップル効果  -->
+    <style name="Clickable" parent="TextAppearance.AppCompat">
+        <item name="android:background">?android:selectableItemBackground</item>
+        <item name="android:foreground">?android:selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="CircleClickable" parent="TextAppearance.AppCompat">
+        <item name="android:background">?android:selectableItemBackgroundBorderless</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="CustomSwitch" parent="Theme.AppCompat.Light">
+        <!--ボタンON時のボタンの通り道（透明度30%）・ボタンとタッチフィードバックカラー-->
+        <item name="colorControlActivated">@color/secondaryColor</item>
+        <!--ボタンOFF時のボタンの通り道（透明度30%）-->
+        <item name="android:colorForeground">#c0c0c0</item>
+        <!-- OFFボタンを押したときのタッチフィードバックカラー -->
+        <item name="colorControlHighlight">#c0c0c0</item>
+    </style>
+
+</resources>
