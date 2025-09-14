@@ -20,37 +20,37 @@ import javax.inject.Singleton
 @Module
 @InstallIn(SingletonComponent::class)
 object ApiModule {
-    @Singleton
-    @Provides
-    fun providePostApi(retrofit: Retrofit): SensorLogApi =
-        retrofit.create(SensorLogApi::class.java)
+//    @Singleton
+//    @Provides
+//    fun providePostApi(retrofit: Retrofit): SensorLogApi =
+//        retrofit.create(SensorLogApi::class.java)
+//
+//    @Singleton
+//    @Provides
+//    fun provideGson(): Gson = GsonBuilder().setLenient().create()
+//
+//    @Singleton
+//    @Provides
+//    fun provideHttpClient(): OkHttpClient {
+//        return OkHttpClient.Builder().apply {
+//            connectTimeout(90, TimeUnit.SECONDS)
+//            readTimeout(90, TimeUnit.SECONDS)
+//            writeTimeout(90, TimeUnit.SECONDS)
+//        }.addInterceptor(HttpLoggingInterceptor { message ->
+//            if (BuildConfig.DEBUG) {
+//                val logStr = if(message.length > 2048) message.substring(0, 2048) else message
+//                Log.d("OkHttpClientLog", logStr)
+//            }
+//        }.setLevel(HttpLoggingInterceptor.Level.BODY)).addInterceptor(ApiKeyInterceptor())
+//            .build()
+//    }
 
-    @Singleton
-    @Provides
-    fun provideGson(): Gson = GsonBuilder().setLenient().create()
-
-    @Singleton
-    @Provides
-    fun provideHttpClient(): OkHttpClient {
-        return OkHttpClient.Builder().apply {
-            connectTimeout(90, TimeUnit.SECONDS)
-            readTimeout(90, TimeUnit.SECONDS)
-            writeTimeout(90, TimeUnit.SECONDS)
-        }.addInterceptor(HttpLoggingInterceptor { message ->
-            if (BuildConfig.DEBUG) {
-                val logStr = if(message.length > 2048) message.substring(0, 2048) else message
-                Log.d("OkHttpClientLog", logStr)
-            }
-        }.setLevel(HttpLoggingInterceptor.Level.BODY)).addInterceptor(ApiKeyInterceptor())
-            .build()
-    }
-
-    @Singleton
-    @Provides
-    fun provideRetrofit(okHttpClient: OkHttpClient, gson: Gson): Retrofit =
-        Retrofit.Builder()
-            .baseUrl(BuildConfig.API_BASE_URL)
-            .client(okHttpClient)
-            .addConverterFactory(GsonConverterFactory.create(gson))
-            .build()
+//    @Singleton
+//    @Provides
+//    fun provideRetrofit(okHttpClient: OkHttpClient, gson: Gson): Retrofit =
+//        Retrofit.Builder()
+//            .baseUrl(BuildConfig.API_BASE_URL)
+//            .client(okHttpClient)
+//            .addConverterFactory(GsonConverterFactory.create(gson))
+//            .build()
 }

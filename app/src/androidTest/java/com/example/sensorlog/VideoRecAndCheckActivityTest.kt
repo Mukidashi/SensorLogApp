@@ -1,4 +1,4 @@
-package com.urbanxtech.roadmanagerroadsurfaceconditionsurvey
+package com.example.sensorlog
 
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider.*

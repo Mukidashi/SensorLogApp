@@ -55,7 +55,7 @@ class FileUtils {
 
         fun getSdcardFileDir(): File {
             val filesDir = Environment.getExternalStorageDirectory()
-            val urbanXFolder = File(filesDir, "UrbanXMedia")
+            val urbanXFolder = File(filesDir, "SensorLogOut")
             if (!urbanXFolder.exists()) {
                 urbanXFolder.mkdirs()
             }

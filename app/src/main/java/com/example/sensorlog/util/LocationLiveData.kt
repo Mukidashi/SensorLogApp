@@ -2,7 +2,7 @@ package com.example.sensorlog.util
 
 import android.location.Location
 import androidx.lifecycle.LiveData
-import com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.repository.LocationRepository
+import com.example.sensorlog.repository.LocationRepository
 import javax.inject.Inject
 
 class LocationLiveData @Inject constructor(

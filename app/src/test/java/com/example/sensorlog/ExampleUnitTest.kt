@@ -1,4 +1,4 @@
-package com.urbanxtech.roadmanagerroadsurfaceconditionsurvey
+package com.example.sensorlog
 
 import org.junit.Test
 

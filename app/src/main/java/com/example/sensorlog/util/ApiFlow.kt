@@ -1,6 +1,6 @@
 package com.example.sensorlog.util
 
-import sensorlogapp.model.Future
+import com.example.sensorlog.model.Future
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.*
 import retrofit2.HttpException

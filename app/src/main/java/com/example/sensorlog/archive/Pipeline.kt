@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.archive
+package com.example.sensorlog.archive
 
 import android.hardware.camera2.CameraCaptureSession
 import android.hardware.camera2.CameraCharacteristics
@@ -23,7 +23,7 @@ import android.util.Size
 import android.view.Surface
 import com.example.android.camera.utils.AutoFitSurfaceView
 
-import com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.archive.EncoderWrapper
+import com.example.sensorlog.archive.EncoderWrapper
 
 abstract class Pipeline(width: Int, height: Int, fps: Int, filterOn: Boolean,
                         characteristics: CameraCharacteristics, encoder: EncoderWrapper,

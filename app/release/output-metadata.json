@@ -4,7 +4,7 @@
     "type": "APK",
     "kind": "Directory"
   },
-  "applicationId": "com.urbanxtech.roadmanagerroadsurfaceconditionsurvey",
+  "applicationId": "com.example.sensorlog",
   "variantName": "release",
   "elements": [
     {

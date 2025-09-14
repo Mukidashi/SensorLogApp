@@ -101,7 +101,7 @@
         android:layout_height="60dp"
         android:layout_marginTop="16dp"
         android:scaleType="centerCrop"
-        android:src="@drawable/rm_road_surface_condition_survey_icon_foreground"
+        android:src="@drawable/sensorlog_icon_foreground"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />

@@ -1,4 +1,4 @@
-package com.urbanxtech.roadmanagerroadsurfaceconditionsurvey
+package com.example.sensorlog
 
 import android.animation.ObjectAnimator
 import android.animation.ValueAnimator
@@ -18,7 +18,7 @@ import android.widget.SeekBar.OnSeekBarChangeListener
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.content.res.AppCompatResources
 import coil.load
-import com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.databinding.ActivityMediaPlayBinding
+import com.example.sensorlog.databinding.ActivityMediaPlayBinding
 import java.util.Timer
 import java.util.TimerTask
 

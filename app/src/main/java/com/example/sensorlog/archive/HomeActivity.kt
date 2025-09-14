@@ -1,4 +1,4 @@
-package com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.archive
+package com.example.sensorlog.archive
 
 import android.content.Context
 import android.content.Intent
@@ -6,8 +6,8 @@ import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
 import android.view.Window
 import android.view.WindowManager
-import com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.databinding.ActivityHomeBinding
-import com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.util.RoadmanagerRoadSurfaceConditionSurveyPermissionObserver
+import com.example.sensorlog.databinding.ActivityHomeBinding
+import com.example.sensorlog.util.SensorLogPermissionObserver
 import dagger.hilt.android.AndroidEntryPoint
 import javax.inject.Inject
 
@@ -26,7 +26,7 @@ class HomeActivity : AppCompatActivity() {
     }
 
     @Inject
-    lateinit var locationPermissionObserver: RoadmanagerRoadSurfaceConditionSurveyPermissionObserver
+    lateinit var locationPermissionObserver: SensorLogPermissionObserver
 
     private lateinit var binding: ActivityHomeBinding
 

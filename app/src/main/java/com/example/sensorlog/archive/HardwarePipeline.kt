@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.archive
+package com.example.sensorlog.archive
 
 import android.graphics.Rect
 import android.graphics.SurfaceTexture
@@ -46,7 +46,7 @@ import java.nio.ByteOrder
 import java.nio.IntBuffer
 import kotlin.RuntimeException
 
-import com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.archive.EncoderWrapper
+import com.example.sensorlog.archive.EncoderWrapper
 
 /** Generates a fullscreen quad to cover the entire viewport. Applies the transform set on the
     camera surface to adjust for orientation and scaling when used for copying from the camera

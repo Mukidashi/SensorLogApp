@@ -7,7 +7,7 @@
 
     <fragment
         android:id="@+id/videoRecordFragment"
-        android:name="com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.ui.recorder.VideoRecordFragment"
+        android:name="com.example.sensorlog.ui.recorder.VideoRecordFragment"
         android:label="fragment_recorder"
         tools:layout="@layout/fragment_video_record" >
         <action
@@ -21,7 +21,7 @@
 
     <fragment
         android:id="@+id/videoCheckFragment"
-        android:name="com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.ui.recordcheck.VideoCheckFragment"
+        android:name="com.example.sensorlog.ui.recordcheck.VideoCheckFragment"
         android:label="fragment_record_check"
         tools:layout="@layout/fragment_video_check">
         <action

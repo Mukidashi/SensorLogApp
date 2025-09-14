@@ -1,4 +1,4 @@
-package sensorlogapp
+package com.example.sensorlog
 
 import android.app.Application
 import dagger.hilt.android.HiltAndroidApp

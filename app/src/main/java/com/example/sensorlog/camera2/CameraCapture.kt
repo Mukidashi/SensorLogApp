@@ -49,10 +49,12 @@ class CameraCapture @Inject constructor(
         const val videoHeight = 1080
         const val videoWidth = 1920
         const val camFps: Int = 30
-        const val bitRate: Int = 30_000_000
+//        const val bitRate: Int = 30_000_000
+        const val bitRate: Int = 20_000_000
         private var useOIS: Boolean = true
 //        private var focusDist: Float = 0.0f
-        private var focusDist: Float = 0.1429f  // equals to 7m
+//        private var focusDist: Float = 0.1429f  // equals to 7m
+        private var focusDist: Float = 1.0f
         private var camExpTime: Long = 4000000 // 1/250 shutter speed
     }
 

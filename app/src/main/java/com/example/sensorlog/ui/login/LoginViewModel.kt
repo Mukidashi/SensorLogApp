@@ -1,9 +1,9 @@
-package com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.ui.login
+package com.example.sensorlog.ui.login
 
 import androidx.lifecycle.*
-import com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.model.Future
-import com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.model.Login
-import com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.repository.RoadManagerApiRepository
+import com.example.sensorlog.model.Future
+import com.example.sensorlog.model.Login
+import com.example.sensorlog.repository.SensorLogApiRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.collect
 import kotlinx.coroutines.flow.onEach
@@ -14,7 +14,7 @@ import java.util.*
 import javax.inject.Inject
 
 @HiltViewModel
-class LoginViewModel @Inject constructor(private val roadManagerApiRepository: RoadManagerApiRepository) :
+class LoginViewModel @Inject constructor(private val sensorlogApiRepository: SensorLogApiRepository) :
     ViewModel() {
 
     private val _userInfo = MutableLiveData<Future<Login>>(Future.Proceeding)
@@ -30,7 +30,7 @@ class LoginViewModel @Inject constructor(private val roadManagerApiRepository: R
             .addFormDataPart("username", userName)
             .addFormDataPart("password", password)
             .build()
-        roadManagerApiRepository.login(requestBody).onEach { _userInfo.value = it }
+        sensorlogApiRepository.login(requestBody).onEach { _userInfo.value = it }
             .collect()
     }
 
@@ -39,7 +39,7 @@ class LoginViewModel @Inject constructor(private val roadManagerApiRepository: R
             .setType(MultipartBody.FORM)
             .addFormDataPart("timestamp", getTimestamp())
             .build()
-        roadManagerApiRepository.postAppStartTime(requestBody).onEach {
+        sensorlogApiRepository.postAppStartTime(requestBody).onEach {
             _appStartInfo.value = it
         }.collect()
     }

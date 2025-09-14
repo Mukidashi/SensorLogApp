@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.archive
+package com.example.sensorlog.archive
 
 import android.hardware.camera2.CameraCaptureSession
 import android.hardware.camera2.CameraCharacteristics

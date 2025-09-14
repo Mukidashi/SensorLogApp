@@ -16,7 +16,7 @@ import com.example.sensorlog.model.Future
 import com.example.sensorlog.model.Login
 import com.example.sensorlog.model.LoginUserInfo
 import com.example.sensorlog.util.PermissionListener
-import com.example.sensorlog.util.RoadmanagerRoadSurfaceConditionSurveyPermissionObserver
+import com.example.sensorlog.util.SensorLogPermissionObserver
 import dagger.hilt.android.AndroidEntryPoint
 import javax.inject.Inject
 
@@ -28,7 +28,7 @@ class LoginFragment : Fragment() {
     }
 
     @Inject
-    lateinit var locationPermissionObserver: RoadmanagerRoadSurfaceConditionSurveyPermissionObserver
+    lateinit var locationPermissionObserver: SensorLogPermissionObserver
 
     private val viewModel: LoginViewModel by viewModels()
     private var _binding: FragmentLoginMaterialBinding? = null

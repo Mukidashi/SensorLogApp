@@ -1,4 +1,4 @@
-package com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.archive
+package com.example.sensorlog.archive
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -20,10 +20,11 @@ import androidx.fragment.app.Fragment
 import androidx.fragment.app.viewModels
 import androidx.lifecycle.lifecycleScope
 import com.example.android.camera.utils.getPreviewOutputSize
-import com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.R
-import com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.databinding.FragmentRecorderBinding
-import com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.util.PermissionListener
-import com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.util.RoadmanagerRoadSurfaceConditionSurveyPermissionObserver
+import com.example.sensorlog.R
+import com.example.sensorlog.databinding.FragmentRecorderBinding
+import com.example.sensorlog.util.PermissionListener
+import com.example.sensorlog.util.SensorLogPermissionObserver
+import com.example.sensorlog.util.LocationLiveData
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -60,7 +61,7 @@ class RecorderFragment : Fragment(), SensorEventListener {
     }
 
     @Inject
-    lateinit var locationPermissionObserver: RoadmanagerRoadSurfaceConditionSurveyPermissionObserver
+    lateinit var locationPermissionObserver: SensorLogPermissionObserver
 
     private val viewModel: RecorderViewModel by viewModels()
     private var _binding: FragmentRecorderBinding? = null

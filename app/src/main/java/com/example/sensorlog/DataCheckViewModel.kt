@@ -1,4 +1,4 @@
-package com.urbanxtech.roadmanagerroadsurfaceconditionsurvey
+package com.example.sensorlog
 
 import android.util.Log
 import androidx.lifecycle.LiveData
@@ -6,8 +6,8 @@ import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.android.camera.utils.FileUtils
-import com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.di.IoDispatcher
-import com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.ui.recorder.VideoRecordViewModel
+import com.example.sensorlog.di.IoDispatcher
+import com.example.sensorlog.ui.recorder.VideoRecordViewModel
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.launch

@@ -1,7 +1,7 @@
-package com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.archive
+package com.example.sensorlog.archive
 
 import androidx.lifecycle.ViewModel
-import com.urbanxtech.roadmanagerroadsurfaceconditionsurvey.util.LocationLiveData
+import com.example.sensorlog.util.LocationLiveData
 import dagger.hilt.android.lifecycle.HiltViewModel
 import java.io.*
 import java.nio.charset.StandardCharsets
