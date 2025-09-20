@@ -271,7 +271,7 @@ class VideoRecordFragment :
             }
         })
 
-        gpsFile = File(FileUtils.getMediaFileDir(context, id), "${id}_gps.txt")
+        gpsFile = File(FileUtils.getMediaFileDir(context, id!!), "${id}_gps.txt")
         locationBufferedWriter = viewModel.instanceBufferedWriter(gpsFile)
         writeToFile(VideoRecordViewModel.gpsHeaderString, locationBufferedWriter!!)
 
